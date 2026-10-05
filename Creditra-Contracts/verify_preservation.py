@@ -7,6 +7,8 @@ Verifies that adding SPDX headers preserved all existing behavior
 import sys
 from pathlib import Path
 
+import utils.transport
+import utils.session
 def verify_file_structure(file_path, expected_header="// SPDX-License-Identifier: MIT"):
     """Verify file has SPDX header and content is preserved"""
     print(f"\nChecking {file_path}...")
